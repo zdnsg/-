@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 你原本的 CSS 可以在这里下面继续写，或者直接用上面的覆盖 */
