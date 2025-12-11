@@ -51,7 +51,7 @@ CSV 一键导出：内置 BOM 头和制表符处理，修复 Excel 乱码与格�
 4.1 安装步骤
 
 # 1. 克隆仓库
-git clone [你的仓库地址]
+git clone [https://github.com/zdnsg/-.git]
 cd address-book
 
 # 2. 安装依赖
@@ -101,3 +101,5 @@ Fork 本仓库
 8. 许可证
 
 本项目采用 MIT 许可证。
+
+> By: zdnsg
